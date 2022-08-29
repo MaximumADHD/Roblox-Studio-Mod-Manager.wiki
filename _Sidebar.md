@@ -13,4 +13,4 @@ Main pages:
 
 Other: 
 
-* [Changelog](https://github.com/MaximumADHD/Roblox-Studio-Mod-Manager/wiki/Wiki-Changelog-(since-29-08-2022))
+* [Wiki Changelog](https://github.com/MaximumADHD/Roblox-Studio-Mod-Manager/wiki/Wiki-Changelog-(since-29-08-2022))
