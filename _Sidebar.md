@@ -8,3 +8,9 @@ Main pages:
 
 * [About](https://github.com/MaximumADHD/Roblox-Studio-Mod-Manager/wiki/About)
 
+
+***
+
+Other: 
+
+* [Changelog](https://github.com/MaximumADHD/Roblox-Studio-Mod-Manager/wiki/Wiki-Changelog-(since-29-08-2022))
